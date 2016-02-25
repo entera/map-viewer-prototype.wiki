@@ -1,7 +1,7 @@
 - Geometries
-  - Point
-  - LineString
-  - Polygon
-  - MultiPoint
-  - MultiLineString
-  - MultiPolygon
+  - [ ] Point
+  - [ ] LineString
+  - [ ] Polygon
+  - [ ] MultiPoint
+  - [ ] MultiLineString
+  - [ ] MultiPolygon
