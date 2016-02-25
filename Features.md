@@ -5,3 +5,6 @@
   - [ ] MultiPoint
   - [ ] MultiLineString
   - [ ] MultiPolygon
+
+- Styles
+  - [ ] PointStyle
