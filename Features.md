@@ -1,4 +1,4 @@
-- Geometries &mdash; Simple Features Specification (SFS)
+- **Geometries** &mdash; Simple Features Specification (SFS)
   - [ ] Point
   - [ ] LineString
   - [ ] Polygon
@@ -6,7 +6,7 @@
   - [ ] MultiLineString
   - [ ] MultiPolygon
 
-- Styles &mdash; Styled Layer Descriptor (SLD), Symbology Encoding (SE)
+- **Styles** &mdash; Styled Layer Descriptor (SLD), Symbology Encoding (SE)
   - [ ] PointSymbolizer
   - [ ] LineStringSymbolizer
   - [ ] PolygonSymbolizer
